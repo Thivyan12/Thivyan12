@@ -12,7 +12,7 @@ Pre-final year student with a strong foundation in programming languages like Py
 ⭐ Tracking each progress for better outcome  
 <br>
 ### Foundation
-Full Stack&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;Machine Learning&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;AWS
+Full Stack&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;Machine Learning&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;AWS|&nbsp;&nbsp;&nbsp;LLM
 <br>
 <br>
 <br>
